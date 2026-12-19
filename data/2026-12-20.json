@@ -73,13 +73,13 @@
       "leg1Status": "scheduled",
       "leg1Delay": 0,
       "leg1DepActual": null,
-      "leg1ArrActual": "05:33",
+      "leg1ArrActual": "05:35",
       "leg1ScheduledDep": "03:50",
       "leg1ScheduledArr": "06:00",
       "leg1EstimatedDep": null,
-      "leg1EstimatedArr": "05:33",
+      "leg1EstimatedArr": "05:35",
       "leg1DepDisplay": "03:50",
-      "leg1ArrDisplay": "05:33",
+      "leg1ArrDisplay": "05:35",
       "leg1DepLabel": "Scheduled departure",
       "leg1ArrLabel": "Estimated arrival",
       "leg1Duration": "4h40m",
@@ -108,7 +108,7 @@
       "leg2SourceUrl": "https://fs.qatarairways.com/flightstatus/search",
       "leg2Missing": false,
       "layoverScheduledMinutes": 205,
-      "layoverActualMinutes": 232,
+      "layoverActualMinutes": 230,
       "minimumLayoverMinutes": 90,
       "connectionPossible": true,
       "connectionReason": null,
@@ -128,6 +128,6 @@
       "error": "Air India now exposes official INR route-fare pages and an authenticated status flow, but the BLR to FRA feeder-flight mapping in this tracker still needs a refresh before live automation can be switched on safely."
     }
   },
-  "snapshotGeneratedAt": "2026-12-19T16:27:21.552Z",
+  "snapshotGeneratedAt": "2026-12-19T20:49:56.754Z",
   "pagesUrl": "https://vikrantsingh29.github.io/flightSearch/"
 }
