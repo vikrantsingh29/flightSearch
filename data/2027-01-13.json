@@ -81,6 +81,6 @@
       "error": "Air India now exposes official INR route-fare pages and an authenticated status flow, but the BLR to FRA feeder-flight mapping in this tracker still needs a refresh before live automation can be switched on safely."
     }
   },
-  "snapshotGeneratedAt": "2027-01-01T14:26:08.078Z",
+  "snapshotGeneratedAt": "2027-01-01T23:12:19.425Z",
   "pagesUrl": "https://vikrantsingh29.github.io/flightSearch/"
 }
